@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex — Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">&lt;Amina /&gt;</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"    class="nav-link active">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / ABOUT ===== -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="hero-greeting">HELLO, WORLD 👋</p>
+      <h1 class="hero-title">
+        I'm <span class="gradient-text">Amina</span><br />Frontend Developer.
+      </h1>
+      <p class="hero-bio">
+        I build responsive, interactive web experiences using
+        HTML, CSS, and JavaScript. Currently interning at
+        <strong>CodeAlpha</strong>.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects →</a>
+        <a href="#contact"  class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="blob"></div>
+      <div class="code-card">
+        <span class="cc-line"><span class="kw">const</span> dev = {</span>
+        <span class="cc-line indent"><span class="key">name</span>: <span class="str">"Alex"</span>,</span>
+        <span class="cc-line indent"><span class="key">skills</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>],</span>
+        <span class="cc-line indent"><span class="key">status</span>: <span class="str">"open to work"</span></span>
+        <span class="cc-line">};</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-sub">Technologies I work with</p>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">HTML &amp; CSS</span>
+            <span class="skill-pct" style="color:#e34c26">92%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:92%; --color:#e34c26"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-pct" style="color:#f7df1e">85%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:85%; --color:#f7df1e"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Responsive Design</span>
+            <span class="skill-pct" style="color:#61dafb">88%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:88%; --color:#61dafb"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Git &amp; GitHub</span>
+            <span class="skill-pct" style="color:#f05032">80%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:80%; --color:#f05032"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Figma / UI Design</span>
+            <span class="skill-pct" style="color:#a259ff">75%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:75%; --color:#a259ff"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Problem Solving</span>
+            <span class="skill-pct" style="color:#1db954">90%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="--pct:90%; --color:#1db954"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-dark" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Built during CodeAlpha Internship</p>
+      <div class="projects-grid">
+
+        <div class="project-card" style="--accent:#6c63ff">
+          <div class="project-emoji">🖼️</div>
+          <h3 class="project-title">Image Gallery</h3>
+          <p class="project-desc">
+            Responsive gallery with lightbox, next/prev navigation,
+            hover effects, smooth transitions and category filters.
+          </p>
+          <div class="project-tags">
+            <span class="tag" style="color:#6c63ff">HTML</span>
+            <span class="tag" style="color:#6c63ff">CSS</span>
+            <span class="tag" style="color:#6c63ff">JavaScript</span>
+          </div>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+
+        <div class="project-card" style="--accent:#ff9f0a">
+          <div class="project-emoji">🧮</div>
+          <h3 class="project-title">Calculator</h3>
+          <p class="project-desc">
+            iOS-style calculator with all arithmetic operations,
+            real-time expression display, keyboard support and
+            responsive UI.
+          </p>
+          <div class="project-tags">
+            <span class="tag" style="color:#ff9f0a">HTML</span>
+            <span class="tag" style="color:#ff9f0a">CSS</span>
+            <span class="tag" style="color:#ff9f0a">JavaScript</span>
+          </div>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+
+        <div class="project-card" style="--accent:#ff6b6b">
+          <div class="project-emoji">🚀</div>
+          <h3 class="project-title">Portfolio Site</h3>
+          <p class="project-desc">
+            This portfolio — fully responsive with smooth scroll,
+            scroll animations, skills bars and a working
+            contact form.
+          </p>
+          <div class="project-tags">
+            <span class="tag" style="color:#ff6b6b">HTML</span>
+            <span class="tag" style="color:#ff6b6b">CSS</span>
+            <span class="tag" style="color:#ff6b6b">JavaScript</span>
+          </div>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+
+        <div class="project-card" style="--accent:#1db954">
+          <div class="project-emoji">🎵</div>
+          <h3 class="project-title">Music Player</h3>
+          <p class="project-desc">
+            JavaScript music player interface with play/pause/next/prev,
+            progress bar, volume control, and playlist support.
+          </p>
+          <div class="project-tags">
+            <span class="tag" style="color:#1db954">HTML</span>
+            <span class="tag" style="color:#1db954">CSS</span>
+            <span class="tag" style="color:#1db954">JavaScript</span>
+          </div>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Let's build something together</p>
+
+      <div class="contact-wrap">
+        <!-- Info -->
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <span>alex@email.com</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🐙</span>
+            <span>github.com/alex</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <span>linkedin.com/in/alex</span>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form" id="contactForm">
+          <input  class="form-input" id="fname"   type="text"  placeholder="Your Name"      />
+          <input  class="form-input" id="femail"  type="email" placeholder="Email Address"  />
+          <textarea class="form-input form-textarea" id="fmsg" rows="5" placeholder="Your Message"></textarea>
+          <button class="btn btn-primary" id="sendBtn" onclick="sendMessage()">Send Message →</button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Made with ❤️ using HTML, CSS &amp; JavaScript</p>
+    <p>CodeAlpha Frontend Development Internship · Amina © 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
